@@ -19,7 +19,7 @@ def generate_plan(goal):
 
     IMPORTANT: Do not use any bold,italic or markdown formatting."""
 
-    response = client.chat.completions.create(model="llama-3.1-8b-instant",messages=[{"role": "user", "content": prompt}])
+    response = client.chat.completions.create(model="openai/gpt-oss-20b",messages=[{"role": "user", "content": prompt}])
 
     raw_text = response.choices[0].message.content
     steps = []

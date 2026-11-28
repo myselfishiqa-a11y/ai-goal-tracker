@@ -27,8 +27,8 @@ def show_reminder():
 
 def start_reminders():
 
-    schedule.every().day.at("09:00").do(show_reminder)
-    #schedule.every(1).minutes.do(show_reminder)
+    #schedule.every().day.at("09:00").do(show_reminder)
+    schedule.every(1).minutes.do(show_reminder)
 
     def run_scheduler():
         while True:

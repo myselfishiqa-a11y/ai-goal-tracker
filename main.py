@@ -74,7 +74,7 @@ def delete_goal():
         print("\nNo goals added!Add a goal first.")
         return
     print("Your current goals are:\n")
-    for goal_idx in len(goals_list):
+    for goal_idx in range(len(goals_list)):
         print(f"Goal {goal_idx+1} : {goals_list[goal_idx].title}")
     goal_no=int(input("Enter goal number to be deleted:"))
     try:
@@ -90,7 +90,7 @@ def undo_step():
         print("\nNo goals added!Add a goal first.")
         return
     print("Your current goals are:\n")
-    for goal_idx in len(goals_list):
+    for goal_idx in range(len(goals_list)):
         print(f"Goal {goal_idx+1} : {goals_list[goal_idx].title}")
     goal_no=int(input("\nEnter goal number whose step is to be undone:"))
     try:
